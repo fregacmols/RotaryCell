@@ -1,6 +1,6 @@
 <span class="kicker">RotaryCell / build guide</span>
 
-# Upload the firmware
+# Upload firmware v0.12.1
 
 The first installation is made through the LilyGO's **ESP-USB** connector using
 Arduino IDE. The modem's USB connector is not used for this step. Once a full
@@ -17,18 +17,15 @@ are required.
 Install Arduino IDE 2.x, open **Tools → Board → Boards Manager**, and install
 version **3.3.11** of **esp32 by Espressif Systems**.
 
-Download the
-[`ESP-RotaryCell_v0.11.1-dev` guide-firmware ZIP](downloads/ESP-RotaryCell_v0.11.1-dev-source.zip),
-extract it and open the `.ino` file from the complete versioned folder. Arduino
-IDE should show the other `.cpp` and `.h` files as tabs alongside the sketch;
-keep the whole folder together.
+Download the [RotaryCell source archive](https://github.com/fregacmols/RotaryCell/archive/refs/heads/main.zip) and extract it. Open the following sketch inside the extracted repository:
 
-This is the **required firmware for the illustrated PCB build**. It implements
-the GPIO35 hardware reset and GPIO21 AG1171 power control used by the guide.
-The repository's [`firmware/current`](https://github.com/fregacmols/RotaryCell/tree/main/firmware/current)
-folder now points to this guide firmware. Version 0.10.4 is retained in the
-archive for existing installations, but it predates those two connections and
-is not the correct choice for this build.
+`development/firmware/ESP-RotaryCell_v0.12.1/ESP-RotaryCell_v0.12.1.ino`
+
+Keep the entire [v0.12.1 sketch folder](https://github.com/fregacmols/RotaryCell/tree/main/development/firmware/ESP-RotaryCell_v0.12.1) together. Arduino IDE should display the other `.cpp` and `.h` files as tabs.
+
+Every build requires the **GPIO35 hardware reset circuit** and **GPIO21 AG1171 power control**. Install both connections before running the final checks.
+
+For an existing phone with OTA support, use the firmware update section on the maintenance page (under **System** on v0.12.x) and upload `RotaryCell_v0.12.1_OTA.bin` from the v0.12.1 folder. For a new controller, continue with the USB installation below.
 
 ## 2. Connect the controller
 
@@ -61,6 +58,8 @@ Use these settings under **Tools**:
 ![Arduino IDE Tools menu with the ESP32-S3 board and upload settings selected](images/firmware-arduino-board-settings.png)
 
 ## 3. Compile and upload
+
+The screenshots illustrate the upload procedure. Check that your sketch name ends in `v0.12.1` even if an earlier version appears in a screenshot.
 
 Click **Verify** first. A successful build ends with the program-storage and
 dynamic-memory summaries rather than an error message.

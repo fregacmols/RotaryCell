@@ -2,8 +2,9 @@
   <div class="hero-copy">
     <span class="kicker">The RotaryCell build guide</span>
     <h1>Convert a rotary phone for cellular service.</h1>
-    <p class="lead">Build the electronics, prepare the wiring, load the firmware and install RotaryCell in a Western Electric 500-series telephone.</p>
+    <p class="lead">Build the electronics, prepare the wiring, load firmware v0.12.1 and install RotaryCell in a Western Electric 500-series telephone.</p>
     <a href="materials.html" class="md-button md-button--primary">Start with materials →</a>
+    <a href="usage.html" class="md-button">Already have a RotaryCell? Open the owner’s guide →</a>
   </div>
   <div class="hero-visual">
     <img src="images/rotarycell-featured-finished.png" alt="Completed red RotaryCell telephone centered on an electronics workbench">

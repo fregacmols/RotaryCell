@@ -32,6 +32,7 @@ extra_css:
   - styles.css
 nav:
   - Start here: index.md
+  - Using your RotaryCell: usage.md
   - Complete wiring overview: wiring-overview.md
   - 1 · Materials and sourcing:
       - Bill of materials: materials.md
